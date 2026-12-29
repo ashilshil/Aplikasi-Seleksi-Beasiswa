@@ -2,13 +2,7 @@ package main
 
 import "fmt"
 
-// Aplikasi Penentuan Kelayakan Penerima Beasiswa Mahasiswa
-// Kriteria: IPK, penghasilan orang tua, prestasi, jumlah tanggungan.
-// Hanya memakai paket fmt.
-
 const NMAX = 100
-
-// ---------- pembaca angka (tanpa library tambahan) ----------
 
 func bacaToken() string {
 	var s string
